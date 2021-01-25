@@ -1,4 +1,5 @@
-![MediumAnalytic (1)](https://user-images.githubusercontent.com/16071042/105729117-e151c700-5efa-11eb-9b0b-984df6ed4afe.png)
+![MediumAnalytic](https://user-images.githubusercontent.com/16071042/105735105-532d0f00-5f01-11eb-9fea-a46655cda8aa.png)
+
 
 
 
@@ -26,7 +27,6 @@ Schema for PostgresQL using Sequelize ORM
 | `id`                 | integer   | not null, primary key          |
 | `user_id`            | integer   | not null,  foreign key |
 | `article_id     `    | integer   | not null,  foreign key |
-| `dateWritten`        | datetime  | not null                       |
 
 - `user_id` references `Users` table
 - `project_id` references `UserArticles` table
