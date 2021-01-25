@@ -1,4 +1,5 @@
-![MediumAnalytic](https://user-images.githubusercontent.com/16071042/105719125-f07f4780-5eef-11eb-8ba6-36a3d17121c1.png)
+![MediumAnalytic](https://user-images.githubusercontent.com/16071042/105719480-51a71b00-5ef0-11eb-86bb-75d985ffc473.png)
+
 
 
 
