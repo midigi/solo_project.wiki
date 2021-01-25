@@ -1,4 +1,5 @@
-![MediumAnalytic] (https://dbdiagram.io/embed/600e60ab80d742080a37aef5)
+![MediumAnalytic](https://user-images.githubusercontent.com/16071042/105719125-f07f4780-5eef-11eb-8ba6-36a3d17121c1.png)
+
 
 
 Schema for PostgresQL using Sequelize ORM
